@@ -1,0 +1,17 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Секреты и API-ключи
+.env
+*.key
+credentials.json
+
+# IDE
+.vscode/
+.idea/
